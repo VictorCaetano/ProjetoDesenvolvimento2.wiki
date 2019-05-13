@@ -20,11 +20,19 @@ Victor Marinho Caetano - 31851411
 
 Caio Gabriel contribuiu com as seguintes atividades:
 
-https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama.png https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama%202.png https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama6.jpg
+![Cadastro Prestador](https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama.png) 
+
+![Orçamento](https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama%202.png) 
+
+![Diagrama de Sequencia - Orçamento](https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama6.jpg)
 
 Victor Caetano contribuiu com as seguintes atividades:
 
-https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama%203.png https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama%204.png
-https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama%205.png
+![Cadastro Cliente](https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama%203.png) 
+
+![Diagrama de Sequencia - CadastroCliente](https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama%204.png)
+
+
+![Diagrama de Sequencia - CadastroPrestador](https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama%205.png)
 
 Gratos.
