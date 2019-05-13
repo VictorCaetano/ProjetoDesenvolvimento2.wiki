@@ -16,7 +16,7 @@ Victor Marinho Caetano - 31851411
 
 # Referencia para o projeto
 
-[Projeto](ProjetoDesenvolvimentoSistemas2.uml)
+[Projeto](https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/ProjetoDesenvolvimentoSistemas2.uml)
 
 Caio Gabriel contribuiu com as seguintes atividades:
 
@@ -46,4 +46,7 @@ Victor Caetano contribuiu com as seguintes atividades:
 
 ![Diagrama de Sequencia - CadastroPrestador](https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama%205.png)
 
-Gratos.
+***
+Ambos contribuíram para o Diagrama de Classes de Projeto
+
+Gratos
