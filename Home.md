@@ -14,9 +14,9 @@ Caio Gabriel de Martini - 31751131
 
 Victor Marinho Caetano - 31851411
 
-# Referencia para o projeto
+# Link do repositório
 
-[Projeto](https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/ProjetoDesenvolvimentoSistemas2.uml)
+[Projeto](https://github.com/VictorCaetano/ProjetoDesenvolvimento2)
 
 Caio Gabriel contribuiu com as seguintes atividades:
 
