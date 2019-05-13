@@ -47,9 +47,8 @@ Victor Caetano contribuiu com as seguintes atividades:
 ![Diagrama de Sequencia - CadastroPrestador](https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama%205.png)
 
 ***
-Ambos contribuíram para o Diagrama de Classes de Projeto
+## Ambos contribuíram para o Diagrama de Classes de Projeto
 
-![Diagrama de Classes de Projeto
-]https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama%20de%20Classes%20de%20Projeto.jpg)
+![Diagrama de Classes de Projeto](https://github.com/VictorCaetano/ProjetoDesenvolvimento2/blob/master/Diagrama%20de%20Classes%20de%20Projeto.jpg)
 
 Gratos
